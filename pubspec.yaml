@@ -1,0 +1,43 @@
+name: wifi_threat_map
+description: Wi-Fi Threat Intelligence Map - A security tool for detecting rogue APs and evil twins.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  wifi_scan: 
+  geolocator: 
+  flutter_map: 
+  latlong2: 
+  sqflite: 
+  permission_handler: 
+  pdf: 
+  share_plus: 
+  flutter_local_notifications: 
+  path_provider: 
+  google_fonts: 
+  fl_chart: 
+  intl: 
+  path: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app_icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/app_icon.png"
