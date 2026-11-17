@@ -77,7 +77,7 @@ class _DashboardTabState extends State<_DashboardTab> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('WiDefense')),
+      appBar: AppBar(title: const Text('WiDefender')),
       body: SafeArea(
         child: RefreshIndicator(
           onRefresh: _loadStats,

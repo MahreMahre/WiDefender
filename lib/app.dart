@@ -9,7 +9,7 @@ class WifiThreatMapApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'WiDefense',
+      title: 'WiDefender',
       debugShowCheckedModeBanner: false,
       theme: _buildTheme(),
       home: const HomeScreen(),
