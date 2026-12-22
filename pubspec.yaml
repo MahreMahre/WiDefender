@@ -25,6 +25,8 @@ dependencies:
   fl_chart: 
   intl: 
   path: 
+  firebase_core: 
+  firebase_auth: 
 
 dev_dependencies:
   flutter_test:

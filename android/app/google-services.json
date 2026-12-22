@@ -1,0 +1,190 @@
+{
+  "project_info": {
+    "project_number": "620798247745",
+    "project_id": "eventmanagementsystem-2f759",
+    "storage_bucket": "eventmanagementsystem-2f759.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620798247745:android:c501728a009a4d0a0397c0",
+        "android_client_info": {
+          "package_name": "com.dairy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhbY0R3tg5j8DDL-NUxAQUIdAU9IKXjps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "620798247745-vhfd8otdjj6of95c8v1n9rragq69r97v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dotcoder.ems"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620798247745:android:0f3f0afe17b8cc930397c0",
+        "android_client_info": {
+          "package_name": "com.dotcoder.ems"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhbY0R3tg5j8DDL-NUxAQUIdAU9IKXjps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "620798247745-vhfd8otdjj6of95c8v1n9rragq69r97v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dotcoder.ems"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620798247745:android:47cb752c129083130397c0",
+        "android_client_info": {
+          "package_name": "com.example.campus_subsystem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhbY0R3tg5j8DDL-NUxAQUIdAU9IKXjps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "620798247745-vhfd8otdjj6of95c8v1n9rragq69r97v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dotcoder.ems"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620798247745:android:76a9be94c43baeb70397c0",
+        "android_client_info": {
+          "package_name": "com.example.digifarmer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhbY0R3tg5j8DDL-NUxAQUIdAU9IKXjps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "620798247745-vhfd8otdjj6of95c8v1n9rragq69r97v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dotcoder.ems"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620798247745:android:a65b2a7c99ab6fb40397c0",
+        "android_client_info": {
+          "package_name": "com.example.wifi_threat_map"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhbY0R3tg5j8DDL-NUxAQUIdAU9IKXjps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620798247745-ttdn82vqfn4squlh9110pn9nl81o4gl1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "620798247745-vhfd8otdjj6of95c8v1n9rragq69r97v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dotcoder.ems"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
